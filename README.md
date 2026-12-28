@@ -3,6 +3,8 @@
 Code and data for **Phantom Winners: Estimating Differential Trainer Bias in GRPO**
 by Siva Prasad Nidamanuri.
 
+Paper: https://doi.org/10.5281/zenodo.25727092
+
 A *phantom winner* is a training method that clearly wins inside a flawed trainer, but
 whose lead is no longer seen once the flaw is removed. In our case, a random search over
 32 reward rules picked BAS-GRPO, which beat Dr.GRPO by 22 points on an arithmetic task.
@@ -105,6 +107,9 @@ In the result files, `adapter`, `merged`, `hybrid` and `full` are the paths `mis
 @misc{nidamanuri2026phantom,
   title  = {Phantom Winners: Estimating Differential Trainer Bias in GRPO},
   author = {Nidamanuri, Siva Prasad},
-  year   = {2026}
+  year   = {2026},
+  publisher = {Zenodo},
+  doi    = {10.5281/zenodo.25727092},
+  url    = {https://doi.org/10.5281/zenodo.25727092}
 }
 ```
