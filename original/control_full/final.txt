@@ -1,0 +1,6 @@
+seeds 16 {('adapter', 'dr'): np.float64(36.8), ('adapter', 'r24'): np.float64(54.7), ('full', 'dr'): np.float64(49.3), ('full', 'r24'): np.float64(51.3), ('merged', 'dr'): np.float64(54.7), ('merged', 'r24'): np.float64(53.0)}
+lead full +2.02 [-1.52, 5.55]
+1 mismatch cost to dr +12.56 [-0.69, 25.82]
+2 phantom, arithmetic fixed +15.92 [5.00, 26.85]
+arithmetic alone, dr -5.36 [-15.12, 4.40] r24 -1.64 [-11.46, 8.18]
+('MARK 1', np.False_, 'MARK 2', np.True_)

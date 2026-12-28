@@ -1,0 +1,11 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 92
+exclude = ["original"]
+
+[tool.black]
+line-length = 92
+extend-exclude = "original"

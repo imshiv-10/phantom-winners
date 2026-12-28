@@ -1,0 +1,11 @@
+complete seeds 8
+sampled p untrained 33.7 | Dr.GRPO +30.15 [29.53, 30.76] | maj +28.68 [27.87, 29.50] | Dr.GRPO-maj +1.46 [0.47, 2.45] [1.6, 0.9, 2.3, 1.2, 0.4, 2.0, -0.3, 3.5]
+sampled read untrained 30.4 | Dr.GRPO +29.92 [28.75, 31.08] | maj +28.09 [27.02, 29.17] | Dr.GRPO-maj +1.82 [0.44, 3.21] [1.7, 1.6, 1.2, 1.8, 0.7, 2.6, -0.3, 5.3]
+greedy p untrained 59.2 | Dr.GRPO +6.16 [5.31, 7.01] | maj +6.22 [5.21, 7.24] | Dr.GRPO-maj -0.06 [-1.02, 0.89] [1.2, 0.4, -0.1, -0.4, -1.0, -1.9, -0.3, 1.6]
+greedy read untrained 53.8 | Dr.GRPO +8.37 [6.97, 9.78] | maj +8.23 [6.85, 9.61] | Dr.GRPO-maj +0.15 [-1.30, 1.59] [1.8, 2.2, -0.8, -0.7, -0.7, -1.3, -1.8, 2.5]
+A sampled gain - greedy gain +23.99 [23.05, 24.92]
+MARK A True MARK B [np.False_, np.False_]
+descriptive, old minus new trainer g8 sampled +0.20 [-0.52, 0.93]
+descriptive, old minus new trainer g8 greedy +0.61 [-1.47, 2.68]
+descriptive, old minus new trainer maj sampled -0.46 [-1.67, 0.75]
+descriptive, old minus new trainer maj greedy -1.72 [-3.90, 0.46]

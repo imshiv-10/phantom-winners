@@ -1,0 +1,26 @@
+consec {'sampled': [np.float64(53.2), np.float64(53.9), np.float64(57.7), np.float64(52.7), np.float64(55.6), np.float64(57.9), np.float64(55.7), np.float64(55.9)], 'greedy': [np.float64(53.8), np.float64(56.4), np.float64(57.9), np.float64(56.4), np.float64(57.7), np.float64(58.2), np.float64(57.8), np.float64(60.6)], 'read': [np.float64(49.7), np.float64(51.3), np.float64(53.8), np.float64(50.5), np.float64(52.0), np.float64(52.7), np.float64(49.7), np.float64(55.3)]} len [369, 352, 365, 423, 382, 352, 328, 375] cut [0.26, 0.23, 0.24, 0.47, 0.32, 0.22, 0.18, 0.33]
+spaced {'sampled': [np.float64(57.5), np.float64(52.3), np.float64(54.3), np.float64(54.1), np.float64(54.4), np.float64(52.0), np.float64(54.6), np.float64(53.8)], 'greedy': [np.float64(58.6), np.float64(56.2), np.float64(57.3), np.float64(53.2), np.float64(55.9), np.float64(54.5), np.float64(55.0), np.float64(54.1)], 'read': [np.float64(52.2), np.float64(49.3), np.float64(49.5), np.float64(48.2), np.float64(50.2), np.float64(50.7), np.float64(51.7), np.float64(47.7)]} len [387, 354, 363, 379, 365, 347, 349, 341] cut [0.35, 0.29, 0.28, 0.32, 0.28, 0.25, 0.25, 0.22]
+right {'sampled': [np.float64(61.2), np.float64(62.1), np.float64(61.5), np.float64(64.0)], 'greedy': [np.float64(63.9), np.float64(64.4), np.float64(65.9), np.float64(65.7)], 'read': [np.float64(62.3), np.float64(62.3), np.float64(61.0), np.float64(63.2)]} len [298, 350, 384, 345] cut [0.14, 0.21, 0.32, 0.23]
+g8 {'sampled': [np.float64(64.4), np.float64(64.1), np.float64(64.8), np.float64(63.8)], 'greedy': [np.float64(65.9), np.float64(65.8), np.float64(66.6), np.float64(67.6)], 'read': [np.float64(62.5), np.float64(60.8), np.float64(61.8), np.float64(64.3)]} len [351, 361, 347, 346] cut [0.22, 0.26, 0.23, 0.2]
+maj {'sampled': [np.float64(61.0), np.float64(63.0), np.float64(62.5), np.float64(61.9)], 'greedy': [np.float64(63.2), np.float64(64.5), np.float64(63.5), np.float64(64.3)], 'read': [np.float64(62.0), np.float64(61.0), np.float64(58.8), np.float64(61.7)]} len [335, 352, 373, 370] cut [0.21, 0.19, 0.27, 0.27]
+base {'sampled': [np.float64(33.7)], 'greedy': [np.float64(59.2)], 'read': [np.float64(53.8)]} len [297] cut [0.19]
+Q1 spaced - consec
+  sampled -1.19 [-3.72, 1.33] n=8 seeds+questions [-3.42, 1.07] [np.float64(4.3), np.float64(-1.6), np.float64(-3.4), np.float64(1.4), np.float64(-1.2), np.float64(-5.8), np.float64(-1.1), np.float64(-2.0)]
+  greedy -1.76 [-4.51, 0.98] n=8 seeds+questions [-4.48, 1.08] [np.float64(4.7), np.float64(-0.2), np.float64(-0.6), np.float64(-3.2), np.float64(-1.8), np.float64(-3.8), np.float64(-2.8), np.float64(-6.5)]
+  read -1.96 [-4.68, 0.76] n=8 seeds+questions [-4.94, 0.83] [np.float64(2.5), np.float64(-2.0), np.float64(-4.3), np.float64(-2.3), np.float64(-1.8), np.float64(-2.0), np.float64(2.0), np.float64(-7.7)]
+Q2 arm - untrained; arm - maj
+  g8 sampled vs untrained +30.56 [29.88, 31.23] n=4 seeds+questions [28.24, 33.04]  vs maj +2.18 [0.70, 3.67] n=4
+  g8 greedy vs untrained +7.24 [5.95, 8.54] n=4 seeds+questions [3.83, 10.49]  vs maj +2.61 [1.17, 4.05] n=4
+  g8 read vs untrained +8.54 [6.20, 10.89] n=4 seeds+questions [4.87, 12.08]  vs maj +1.50 [-1.00, 4.00] n=4
+  right sampled vs untrained +28.48 [26.48, 30.47] n=4 seeds+questions [26.02, 31.11]  vs maj +0.11 [-2.18, 2.40] n=4
+  right greedy vs untrained +5.75 [4.22, 7.28] n=4 seeds+questions [2.24, 8.97]  vs maj +1.11 [-0.57, 2.80] n=4
+  right read vs untrained +8.38 [6.95, 9.80] n=4 seeds+questions [4.83, 11.83]  vs maj +1.33 [0.13, 2.54] n=4
+  maj sampled vs untrained +28.37 [27.01, 29.73] n=4 seeds+questions [26.03, 30.89]  
+  maj greedy vs untrained +4.64 [3.65, 5.62] n=4 seeds+questions [1.44, 7.81]  
+  maj read vs untrained +7.04 [4.78, 9.31] n=4 seeds+questions [3.54, 10.58]  
+  spaced sampled vs untrained +20.42 [19.02, 21.81] n=8 seeds+questions [18.13, 22.79]  vs maj -7.53 [-12.28, -2.78] n=4
+  spaced greedy vs untrained -3.64 [-5.10, -2.17] n=8 seeds+questions [-6.94, -0.38]  vs maj -7.55 [-11.95, -3.15] n=4
+  spaced read vs untrained -3.92 [-5.23, -2.60] n=8 seeds+questions [-7.27, -0.60]  vs maj -11.08 [-14.10, -8.06] n=4
+  consec sampled vs untrained +21.61 [20.00, 23.22] n=8 seeds+questions [19.23, 24.13]  vs maj -7.69 [-10.96, -4.41] n=4
+  consec greedy vs untrained -1.87 [-3.50, -0.25] n=8 seeds+questions [-5.17, 1.43]  vs maj -7.74 [-10.24, -5.23] n=4
+  consec read vs untrained -1.96 [-3.64, -0.27] n=8 seeds+questions [-5.33, 1.42]  vs maj -9.54 [-14.66, -4.42] n=4

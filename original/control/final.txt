@@ -1,0 +1,10 @@
+seeds 16 {('adapter', 'dr'): np.float64(36.8), ('adapter', 'r24'): np.float64(54.7), ('hybrid', 'dr'): np.float64(55.0), ('hybrid', 'r24'): np.float64(57.1), ('merged', 'dr'): np.float64(54.7), ('merged', 'r24'): np.float64(53.0)}
+lead hybrid +2.11 [-5.82, 10.04]
+1 mismatch cost to dr +18.27 [11.72, 24.82]
+2 phantom, arithmetic fixed +15.83 [5.18, 26.47]
+arithmetic alone, dr +0.34 [-12.28, 12.97] r24 +4.16 [-4.40, 12.71]
+('MARK 1', np.True_, 'MARK 2', np.True_)
+repack dr 401 58.25 -> 54.5
+repack dr 407 48.5 -> 57.25
+repack r24 401 62.25 -> 65.0
+repack r24 403 56.75 -> 62.25
